@@ -69,6 +69,11 @@ def current_user():
 def home():
     return send_from_directory(BASE, 'index(2).html')
 
+@app.get('/instructions')
+@app.get('/instructions.html')
+def instructions_page():
+    return send_from_directory(BASE, 'instructions.html')
+
 @app.get('/foreign-services')
 def foreign_services_page():
     return send_from_directory(BASE, 'foreign-services.html')
