@@ -2720,7 +2720,32 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
 .developer-service-list{margin:0 0 22px 22px;padding:0;columns:2;column-gap:44px;color:#344054}
 .developer-service-list li{padding:3px 0;break-inside:avoid}
 @media(max-width:700px){.developer-seo-section{padding:28px 0 56px}.developer-seo-content{font-size:14px;line-height:1.7}.developer-service-list{columns:1}}
-</style></head>
+</style><style id="developer-tools-four-column-grid">
+/* Каталог AI-инструментов: сетка 4 колонки с автоматическим числом строк */
+#openpayServicesRows{width:100%}
+.developer-tools-grid{
+  width:min(100% - 48px,1180px);
+  margin:0 auto;
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-auto-rows:104px;
+  gap:14px;
+}
+.developer-tools-grid .openpay-directory-card-tool{
+  width:100%;
+  height:104px;
+  min-width:0;
+  box-sizing:border-box;
+}
+@media(max-width:900px){
+  .developer-tools-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:600px){
+  .developer-tools-grid{width:calc(100% - 28px);grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:86px;gap:9px}
+  .developer-tools-grid .openpay-directory-card-tool{height:86px;padding:12px;border-radius:13px}
+}
+</style>
+</head>
 <body><header>
 <div class="header-inner">
 <a aria-label="OpenPay - главная страница" class="logo-container" href="index.html">
@@ -3227,142 +3252,75 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
     </script>
 <script>
 const openpayDirectoryData = [{"name": "Cursor AI", "cat": "dev", "img": "services/0071_Карта_для_Cursor_AI.svg"}, {"name": "ChatGPT и OpenAI API", "cat": "dev", "img": "services/0090_Карта_для_OpenAI_API.webp"}, {"name": "Claude Pro", "cat": "dev", "img": "services/0065_Карта_для_Claude_Pro.svg"}, {"name": "Gemini AI и Google AI Studio", "cat": "dev", "img": "services/0144_Карта_для_Google_Gemini_API.svg"}, {"name": "Windsurf", "cat": "dev", "img": "services/0571_Карта_для_Windsurf.webp"}, {"name": "Lovable.dev", "cat": "dev", "img": "services/0569_Карта_для_Lovable.webp"}, {"name": "OpenRouter", "cat": "dev", "img": "services/0096_Карта_для_OpenRouter.webp"}, {"name": "Supabase", "cat": "dev", "img": "services/0573_Карта_для_Supabase.webp"}, {"name": "Cloudflare", "cat": "dev", "img": "services/0567_Карта_для_Cloudflare.svg"}, {"name": "n8n", "cat": "dev", "img": "services/0576_Карта_для_n8n_Cloud.webp"}];
-        const openpayDirectoryCategories = [{"id":"dev","name":"AI-инструменты для разработки"}];
-        (function () {
-            const root = document.getElementById('openpay-services');
-            if (!root) return;
-            const nav = document.getElementById('openpayServicesCategories');
-            const categoryWrap = document.getElementById('openpayServicesCategoriesWrap');
-            const more = document.createElement('button');
-            more.type = 'button';
-            more.className = 'openpay-directory-more';
-            more.id = 'openpayServicesMore';
-            more.innerHTML = 'Показать больше категорий <svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg>';
-            const less = document.createElement('button');
-            less.type = 'button';
-            less.className = 'openpay-directory-more';
-            less.innerHTML = 'Показать меньше <svg viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>';
-            less.hidden = true;
-            const rows = document.getElementById('openpayServicesRows');
-            const search = document.getElementById('openpayServicesSearch');
-            const empty = document.getElementById('openpayServicesEmpty');
-            let selected = 'dev';
-            let expanded = false;
+const openpayDirectoryCategories = [{"id":"dev","name":"AI-инструменты для разработки"}];
+(function () {
+    const root = document.getElementById('openpay-services');
+    if (!root) return;
+    const nav = document.getElementById('openpayServicesCategories');
+    const rows = document.getElementById('openpayServicesRows');
+    const search = document.getElementById('openpayServicesSearch');
+    const empty = document.getElementById('openpayServicesEmpty');
+    let selected = 'dev';
 
-            function setExpanded(value) {
-                expanded = value;
-                categoryWrap.classList.toggle('expanded', expanded);
-                more.hidden = expanded;
-                less.hidden = !expanded;
-                more.setAttribute('aria-expanded', String(expanded));
-            }
+    function draw() {
+        nav.innerHTML = '';
+        openpayDirectoryCategories.forEach(cat => {
+            const chip = document.createElement('button');
+            chip.type = 'button';
+            chip.className = 'openpay-directory-chip' + (selected === cat.id ? ' active' : '');
+            chip.textContent = cat.name;
+            chip.addEventListener('click', () => {
+                selected = selected === cat.id ? '' : cat.id;
+                draw();
+            });
+            nav.appendChild(chip);
+        });
 
-            function drawCategories() {
-                nav.innerHTML = '';
-                openpayDirectoryCategories.forEach((cat, index) => {
-                    const b = document.createElement('button');
-                    b.type = 'button';
-                    b.className = 'openpay-directory-chip' + (selected === cat.id ? ' active' : '');
-                    b.textContent = cat.name;
-                    b.hidden = !expanded && index >= 8;
-                    b.addEventListener('click', () => {
-                        selected = selected === cat.id ? '' : cat.id;
-                        draw();
-                    });
-                    nav.appendChild(b);
-                    // Кнопка раскрытия сразу после «Маркетплейсы» (8-я категория).
-                    if (index === 7) nav.appendChild(more);
-                });
-                // Кнопка сворачивания всегда последняя - после «Фитнес и здоровье».
-                nav.appendChild(less);
-            }
+        rows.innerHTML = '';
+        const query = search.value.trim().toLocaleLowerCase('ru');
+        const items = openpayDirectoryData.filter(item => {
+            const categoryMatch = !selected || item.cat === selected;
+            const searchMatch = !query || item.name.toLocaleLowerCase('ru').includes(query);
+            return categoryMatch && searchMatch;
+        });
 
-            function draw() {
-                drawCategories();
-                rows.innerHTML = '';
-                const query = search.value.trim().toLocaleLowerCase('ru');
-                const items = openpayDirectoryData.filter(item => {
-                    const categoryMatch = !selected || item.cat === selected;
-                    const searchMatch = !query || item.name.toLocaleLowerCase('ru').includes(query);
-                    return categoryMatch && searchMatch;
-                });
-                if (!items.length) {
-                    empty.hidden = false;
-                    return;
-                }
-                empty.hidden = true;
+        if (!items.length) {
+            empty.hidden = false;
+            return;
+        }
+        empty.hidden = true;
 
-                const section = document.createElement('section');
-                section.className = 'openpay-directory-row';
-                const slider = document.createElement('div');
-                slider.className = 'openpay-directory-slider';
-                const prev = document.createElement('button');
-                prev.type = 'button';
-                prev.className = 'openpay-directory-arrow';
-                prev.setAttribute('aria-label', 'Прокрутить сервисы влево');
-                prev.innerHTML = '&#8249;';
-                const track = document.createElement('div');
-                track.className = 'openpay-directory-track';
-                track.setAttribute('aria-label', 'Список сервисов');
+        const grid = document.createElement('div');
+        grid.className = 'developer-tools-grid';
+        grid.setAttribute('aria-label', 'Каталог AI-инструментов для разработчиков');
 
-                const columns = window.matchMedia('(max-width: 768px)').matches ? 3 : 5;
-                const pageSize = columns * 3;
-                for (let offset = 0; offset < items.length; offset += pageSize) {
-                    const page = document.createElement('div');
-                    page.className = 'openpay-directory-page';
-                    items.slice(offset, offset + pageSize).forEach(item => {
-                        const card = document.createElement('div');
-                        card.className = 'openpay-directory-card';
-                        card.title = item.name;
-                        const img = document.createElement('img');
-                        img.src = item.img;
-                        img.alt = item.name;
-                        img.loading = 'lazy';
-                        img.decoding = 'async';
-                        img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
-                        card.appendChild(img);
-                        const label = document.createElement('span');
-                        label.className = 'openpay-directory-card-label';
-                        label.textContent = item.name;
-                        card.appendChild(label);
-                        page.appendChild(card);
-                    });
-                    track.appendChild(page);
-                }
+        items.forEach(item => {
+            const card = document.createElement('div');
+            card.className = 'openpay-directory-card openpay-directory-card-tool';
+            card.title = item.name;
 
-                const next = document.createElement('button');
-                next.type = 'button';
-                next.className = 'openpay-directory-arrow';
-                next.setAttribute('aria-label', 'Прокрутить сервисы вправо');
-                next.innerHTML = '&#8250;';
+            const img = document.createElement('img');
+            img.src = item.img;
+            img.alt = item.name;
+            img.loading = 'lazy';
+            img.decoding = 'async';
+            img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
 
-                function updateArrows() {
-                    const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
-                    prev.disabled = track.scrollLeft <= 2;
-                    next.disabled = track.scrollLeft >= maxScroll - 2;
-                }
-                function scrollPage(direction) {
-                    const page = track.querySelector('.openpay-directory-page');
-                    const step = page ? page.getBoundingClientRect().width + 12 : track.clientWidth;
-                    track.scrollBy({ left: direction * step, behavior: 'smooth' });
-                }
-                prev.addEventListener('click', () => scrollPage(-1));
-                next.addEventListener('click', () => scrollPage(1));
-                track.addEventListener('scroll', updateArrows, { passive: true });
-                slider.append(prev, track, next);
-                section.appendChild(slider);
-                rows.appendChild(section);
-                requestAnimationFrame(updateArrows);
-            }
+            const label = document.createElement('span');
+            label.className = 'openpay-directory-card-label';
+            label.textContent = item.name;
 
-            more.addEventListener('click', () => { setExpanded(true); drawCategories(); });
-            less.addEventListener('click', () => { setExpanded(false); drawCategories(); });
-            search.addEventListener('input', draw);
-            setExpanded(false);
-            draw();
-            window.addEventListener('resize', () => draw());
-        })();
-    </script>
+            card.append(img, label);
+            grid.appendChild(card);
+        });
+
+        rows.appendChild(grid);
+    }
+
+    search.addEventListener('input', draw);
+    draw();
+})();
+</script>
 <script>
   // FAQ: анимация может безопасно менять направление даже при быстрых повторных кликах.
   document.querySelectorAll('.openpay-faq-item').forEach((item) => {
