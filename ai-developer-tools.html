@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-
 <html lang="ru">
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>OpenPay — AI-инструменты для программистов</title>
+<title>Оплата AI-инструментов для программистов из России — OpenPay</title>
+<meta name="description" content="Оплачивайте AI-инструменты для разработки, подписки и API из России. Пополняйте виртуальную карту рублями через СБП и используйте её для зарубежных сервисов."/>
 <!-- Подключаем шрифт Inter -->
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
@@ -2676,6 +2676,242 @@ main.faq-page.openpay-faq {
 .service-faq{padding-top:55px!important;padding-bottom:65px!important}.service-faq .faq-title{text-align:center;font-size:38px;margin:0 0 34px}.service-faq .faq-layout{display:block;max-width:970px;margin:0 auto}.service-faq .faq-content{width:100%}.service-faq .faq-group{margin:0}.service-faq .faq-item{border-bottom:1px solid #e9e9e9}.service-faq .faq-item summary{cursor:pointer;font-size:17px;line-height:1.45;padding:20px 42px 20px 0;position:relative;list-style:none}.service-faq .faq-item summary::-webkit-details-marker{display:none}.service-faq .faq-item summary:after{content:"";position:absolute;right:8px;top:50%;width:10px;height:10px;border-right:2px solid #3475e5;border-bottom:2px solid #3475e5;transform:translateY(-70%) rotate(45deg);transition:transform .25s}.service-faq .faq-item[open] summary:after{transform:translateY(-25%) rotate(225deg)}.service-faq .faq-answer{padding:0 35px 20px 0;color:#667085;font-size:15px;line-height:1.65;animation:faqReveal .28s ease}.service-faq .faq-answer p{margin:0}@keyframes faqReveal{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.foreign-nav-menu{left:0;width:210px}.foreign-nav-submenu{left:100%;width:205px}.service-hero{min-height:660px;padding-top:34px}.service-hero-inner{min-height:620px}.service-hero h1{font-size:34px;letter-spacing:-.8px}.service-hero p{font-size:15px}.service-hero-cta{min-height:54px;font-size:15px}.service-terminal-image{height:340px;width:125%;left:50%}.service-subscriptions-card{left:2%;top:294px;width:145px}.sbp-blue-banner{padding:22px 0}.sbp-blue-banner-inner{display:flex;flex-direction:column;align-items:center}.sbp-banner-copy{top:50%;left:24%;width:55%;padding:0;border-radius:0;text-align:left;background:transparent;backdrop-filter:none}.sbp-banner-image{width:55%;max-width:none;max-height:none;margin:0 auto}.sbp-blue-banner h2{font-size:21px}.sbp-blue-banner p{font-size:15px}.apple-google-section{padding:48px 0 35px}.apple-google-visual{min-height:230px}.apple-google-overlay{width:25%;left:70%}.service-faq .faq-title{font-size:29px}.service-faq .faq-item summary{font-size:15px;padding:16px 32px 16px 0}.service-faq .faq-answer{font-size:14px}}
 </style>
+
+<style id="openpay-nav-hover-fix">
+.foreign-nav-dropdown{position:relative;}
+.foreign-nav-menu{top:100%!important;padding-top:12px!important;margin-top:0!important;}
+.foreign-nav-dropdown::after{content:"";position:absolute;left:-18px;right:-18px;top:100%;height:16px;}
+.foreign-nav-item:hover,.foreign-nav-item:focus-within{color:var(--primary-violet)!important;background:rgba(109,40,217,.055)!important;}
+.foreign-nav-submenu{top:-12px!important;}
+.foreign-nav-submenu a:hover,.foreign-nav-submenu a:focus-visible{color:var(--primary-violet)!important;background:rgba(109,40,217,.07)!important;}
+@media(max-width:1024px){.foreign-nav-menu{top:100%!important;}}
+</style>
+
+<style id="neural-networks-page-styles">
+.neural-hero{min-height:820px;padding:30px 0 0;text-align:center;background:#f0f8fd}
+.neural-hero-inner{max-width:1500px;min-height:790px;margin:0 auto}
+.neural-hero h1{margin:0 auto 18px;font-size:clamp(36px,5vw,62px);line-height:1.08;letter-spacing:-1.8px;font-weight:750;color:#101828}
+.neural-hero h1 span{background:linear-gradient(100deg,#6D28D9,#0066FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.neural-hero p{max-width:850px;margin:0 auto 28px;color:#687386;font-size:clamp(16px,2vw,20px);line-height:1.55}
+.neural-hero .service-hero-cta{min-height:56px}
+.neural-stats{padding:26px 20px 12px;text-align:center}
+.neural-catalog{padding:52px 0 64px;background:#fff}
+.neural-catalog .catalog-header{text-align:center;margin:0 auto 30px;padding:0 20px}
+.neural-catalog .catalog-title{font-size:clamp(30px,4vw,44px);line-height:1.16;letter-spacing:-1px;font-weight:750;color:#101828;margin:0 0 12px}
+.neural-catalog .catalog-title span{background:linear-gradient(100deg,#6D28D9,#0066FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.neural-catalog .catalog-subtitle{color:#667085;font-size:16px;margin:0}
+.neural-catalog-grid{width:min(100% - 48px,1180px);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.neural-service-card{height:104px;display:flex;align-items:center;justify-content:center;padding:16px;border:1px solid #e3e7ef;border-radius:16px;background:#fff;transition:transform .2s,border-color .2s,box-shadow .2s}
+.neural-service-card:hover{transform:translateY(-2px);border-color:#c8b7f4;box-shadow:0 8px 22px rgba(50,45,100,.08)}
+.neural-service-card img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.neural-info{padding:54px 20px 64px;background:#f8f9fc}
+.neural-info-inner{max-width:1060px;margin:0 auto}
+.neural-info h2{margin:0 0 20px;color:#101828;font-size:clamp(27px,3.4vw,38px);line-height:1.2;letter-spacing:-.7px}
+.neural-info p{margin:0 0 16px;color:#4b5565;font-size:16px;line-height:1.78}
+.neural-more{margin-top:12px;border:0;border-radius:999px;padding:14px 23px;background:linear-gradient(100deg,#6D28D9,#0066FF);color:#fff;font-size:15px;font-weight:650;cursor:pointer;display:inline-flex;align-items:center;gap:12px;box-shadow:0 7px 20px rgba(109,40,217,.2);transition:transform .2s,box-shadow .2s}
+.neural-more:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(109,40,217,.28)}
+.neural-more svg{width:17px;height:17px;transition:transform .2s;fill:none;stroke:currentColor;stroke-width:2}
+.neural-more[aria-expanded="true"] svg{transform:rotate(180deg)}
+.neural-details{margin-top:22px;padding-top:8px}
+.neural-details[hidden]{display:none}
+.neural-details h3{margin:22px 0 10px;font-size:19px;color:#182230}
+.neural-details p{margin-bottom:13px}
+.neural-details ul{margin:8px 0 18px;padding-left:22px;color:#4b5565;line-height:1.75}
+@media(max-width:900px){.neural-catalog-grid{grid-template-columns:repeat(3,minmax(0,1fr));}}
+@media(max-width:760px){.neural-hero{min-height:660px;padding:34px 0 0}.neural-hero-inner{min-height:620px}.neural-hero h1{font-size:34px;letter-spacing:-.8px}.neural-hero p{font-size:15px}.neural-hero .service-hero-cta{min-height:54px;font-size:15px}.neural-hero .service-terminal-image{height:340px;width:125%;left:50%}.neural-hero .service-subscriptions-card{left:2%;top:294px;width:145px}}
+@media(max-width:600px){.neural-hero{padding:34px 0 0}.neural-hero h1{letter-spacing:-1px}.neural-catalog{padding:38px 0 44px}.neural-catalog-grid{width:calc(100% - 28px);grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.neural-service-card{height:86px;padding:12px;border-radius:13px}.neural-info{padding:38px 18px 46px}.neural-info p{font-size:15px;line-height:1.7}}
+</style>
+<style id="openpay-canonical-header">
+header {
+            position: fixed;
+            top: 24px;
+            left: 0;
+            width: 100%;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+        }
+.header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            padding: 12px 24px;
+            border-radius: var(--radius-pill);
+            box-shadow: var(--shadow-sm);
+            width: 100%;
+            max-width: 1200px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+        }
+.logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+.logo-img {
+            height: 36px;
+            width: 36px;
+            border-radius: 50%;
+            object-fit: cover;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+.logo-text {
+            font-size: 20px;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            background: var(--gradient-text);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+.nav-links {
+            display: flex;
+            justify-content: flex-start;
+            margin-left: 28px;
+            margin-right: auto;
+            gap: 24px;
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--dark-navy);
+        }
+.nav-links a {
+            transition: color 0.3s ease;
+        }
+.nav-links a:hover {
+            color: var(--primary-violet);
+        }
+.header-actions {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+.btn-outline {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: var(--radius-pill);
+            border: 1px solid rgba(10, 37, 64, 0.1);
+            background: transparent;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+.btn-outline:hover {
+            border-color: var(--primary-violet);
+            color: var(--primary-violet);
+            background: rgba(109, 40, 217, 0.05);
+        }
+.btn-icon-img {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+.btn-primary {
+            padding: 12px 24px;
+            border-radius: var(--radius-pill);
+            border: none;
+            background: var(--gradient-brand);
+            color: var(--white);
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 16px rgba(0, 102, 255, 0.3);
+        }
+.btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+.about-dropdown { position: relative; display: flex; align-items: center; }
+.about-dropdown-toggle { display: inline-flex; align-items: center; gap: 7px; padding: 10px 0; }
+.about-chevron { width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .2s ease; }
+.about-dropdown-menu {
+            position: absolute; top: calc(100% + 9px); left: -14px; min-width: 255px;
+            display: flex; flex-direction: column; gap: 0; padding: 12px 0;
+            background: rgba(255,255,255,.98); border: 1px solid rgba(10,37,64,.06);
+            border-radius: 20px; box-shadow: 0 14px 36px rgba(10,37,64,.13);
+            opacity: 0; visibility: hidden; transform: translateY(8px);
+            transition: opacity .18s ease, transform .18s ease, visibility .18s ease; z-index: 200;
+        }
+.about-dropdown-menu a { display: block; padding: 10px 20px; white-space: nowrap; color: #536174; font-size: 14px; font-weight: 400; transition: color .18s ease, background .18s ease; }
+.about-dropdown-menu a:hover, .about-dropdown-menu a:focus-visible { color: var(--primary-violet); background: rgba(109,40,217,.045); }
+.about-dropdown:hover .about-dropdown-menu, .about-dropdown:focus-within .about-dropdown-menu { opacity: 1; visibility: visible; transform: translateY(0); }
+.about-dropdown:hover .about-chevron, .about-dropdown:focus-within .about-chevron { transform: rotate(225deg) translate(-1px,-1px); }
+.foreign-nav-dropdown{position:relative;display:flex;align-items:center}
+.foreign-nav-trigger{display:inline-flex;align-items:center;gap:7px;padding:10px 0;font:inherit;color:var(--dark-navy);background:none;border:0;cursor:pointer;white-space:nowrap;transition:color .3s ease}
+.foreign-nav-menu{position:absolute;top:calc(100% + 9px);left:-14px;min-width:255px;display:flex;flex-direction:column;gap:0;padding:12px 0;background:rgba(255,255,255,.98);border:1px solid rgba(10,37,64,.06);border-radius:20px;box-shadow:0 14px 36px rgba(10,37,64,.13);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .18s ease,transform .18s ease,visibility .18s ease;z-index:200}
+.foreign-nav-trigger:hover,.foreign-nav-trigger:focus-visible,.foreign-nav-dropdown:hover>.foreign-nav-trigger,.foreign-nav-dropdown:focus-within>.foreign-nav-trigger{color:var(--primary-violet)}
+.foreign-nav-dropdown:hover .foreign-nav-menu,.foreign-nav-dropdown:focus-within .foreign-nav-menu{opacity:1;visibility:visible;transform:translateY(0)}
+.foreign-nav-dropdown:hover>.foreign-nav-trigger .about-chevron,.foreign-nav-dropdown:focus-within>.foreign-nav-trigger .about-chevron{transform:rotate(225deg) translate(-1px,-1px)}
+.foreign-nav-item{position:relative;display:flex!important;justify-content:space-between;align-items:center;padding:0 20px!important;color:#536174!important;font-size:14px!important;font-weight:400!important;line-height:1.35;white-space:nowrap;transition:color .18s ease,background .18s ease}
+.foreign-nav-parent-link{display:block;flex:1;padding:10px 0;color:inherit;text-decoration:none}
+.foreign-nav-sub-chevron{flex:0 0 7px;width:7px;height:7px;margin-left:10px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg) translateY(-1px);transition:transform .2s ease}
+.foreign-nav-item:hover .foreign-nav-sub-chevron,.foreign-nav-item:focus-within .foreign-nav-sub-chevron{transform:rotate(135deg) translate(-1px,-1px)}
+.foreign-nav-item:hover,.foreign-nav-item:focus-within,.foreign-nav-item:hover .foreign-nav-parent-link{color:var(--primary-violet)!important;background:rgba(109,40,217,.045)}
+.foreign-nav-submenu{display:flex;flex-direction:column;align-items:stretch;position:absolute;left:calc(100% - 1px);top:-12px;width:255px;padding:12px 0;background:rgba(255,255,255,.98);border:1px solid rgba(10,37,64,.06);border-radius:0 20px 20px 20px;box-shadow:0 14px 36px rgba(10,37,64,.13);opacity:0;visibility:hidden;transform:translateX(7px);transition:opacity .18s ease,transform .18s ease,visibility .18s ease;z-index:201}
+.foreign-nav-item:hover .foreign-nav-submenu,.foreign-nav-item:focus-within .foreign-nav-submenu{opacity:1;visibility:visible;transform:translateX(0)}
+.foreign-nav-submenu a{display:block;width:100%;box-sizing:border-box;padding:9px 20px;color:#536174;font-size:14px;font-weight:400;line-height:1.25;text-decoration:none;white-space:normal;transition:color .18s ease,background .18s ease}
+.foreign-nav-submenu a:hover,.foreign-nav-submenu a:focus-visible{color:var(--primary-violet);background:rgba(109,40,217,.045)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:22px;background:rgba(255,255,255,.88);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);padding:12px 24px;border-radius:var(--radius-pill);box-shadow:var(--shadow-sm);width:100%;max-width:1200px;border:1px solid rgba(255,255,255,.7)}
+.logo-container{display:flex;align-items:center;gap:12px;flex-shrink:0}
+.logo-img{height:36px;width:36px;border-radius:50%;object-fit:cover;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.logo-text{font-size:20px;font-weight:800;letter-spacing:-.5px;background:var(--gradient-text);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.nav-links{display:flex;align-items:center;justify-content:flex-start;margin-left:8px;margin-right:auto;gap:24px;font-size:15px;font-weight:500;color:var(--dark-navy);white-space:nowrap}
+.nav-links>a,.about-dropdown-toggle{color:var(--dark-navy);transition:color .2s ease}
+.nav-links>a:hover,.about-dropdown-toggle:hover{color:var(--primary-violet)}
+.about-dropdown{position:relative;display:flex;align-items:center}
+.about-dropdown-toggle{display:inline-flex;align-items:center;gap:7px;padding:10px 0}
+.about-chevron{width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);transition:transform .2s ease}
+.about-dropdown-menu{position:absolute;top:calc(100% + 9px);left:-14px;min-width:255px;display:flex;flex-direction:column;padding:12px 0;background:rgba(255,255,255,.98);border:1px solid rgba(10,37,64,.06);border-radius:20px;box-shadow:0 14px 36px rgba(10,37,64,.13);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .18s ease,transform .18s ease,visibility .18s ease;z-index:200}
+.about-dropdown-menu a{display:block;padding:10px 20px;white-space:nowrap;color:#536174;font-size:14px;font-weight:400;transition:color .18s ease,background .18s ease}
+.about-dropdown-menu a:hover,.about-dropdown-menu a:focus-visible{color:var(--primary-violet);background:rgba(109,40,217,.045)}
+.about-dropdown:hover .about-dropdown-menu,.about-dropdown:focus-within .about-dropdown-menu{opacity:1;visibility:visible;transform:translateY(0)}
+.about-dropdown:hover .about-chevron,.about-dropdown:focus-within .about-chevron{transform:rotate(225deg) translate(-1px,-1px)}
+.header-actions{display:flex;gap:12px;align-items:center;flex-shrink:0}
+.btn-outline{display:flex;align-items:center;gap:8px;padding:10px 18px;border-radius:var(--radius-pill);border:1px solid rgba(10,37,64,.1);background:transparent;color:#101828;font-size:15px;font-weight:500;cursor:pointer;transition:all .3s ease;white-space:nowrap}
+.btn-outline:hover{border-color:var(--primary-violet);color:var(--primary-violet);background:rgba(109,40,217,.05)}
+.btn-icon-img{width:20px;height:20px;border-radius:50%;object-fit:cover}
+.btn-primary{padding:12px 24px;border-radius:var(--radius-pill);border:0;background:var(--gradient-brand);color:#fff;font-size:15px;font-weight:600;cursor:pointer;transition:transform .2s ease,box-shadow .3s ease;box-shadow:0 4px 16px rgba(0,102,255,.3);white-space:nowrap}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-lg)}
+.foreign-nav-dropdown{position:relative;display:inline-flex;align-items:center}
+.foreign-nav-trigger{font:inherit;color:var(--dark-navy);background:none;border:0;padding:10px 0;cursor:pointer;display:flex;align-items:center;gap:7px;transition:color .3s ease}
+.foreign-nav-menu{display:none;position:absolute;z-index:1000;top:calc(100% + 8px);left:-16px;width:218px;padding:10px 0;background:#fff;border:1px solid #e9edf4;border-radius:14px;box-shadow:0 12px 35px rgba(15,35,65,.13)}
+.foreign-nav-dropdown:hover .foreign-nav-menu,.foreign-nav-dropdown:focus-within .foreign-nav-menu{display:block}
+.foreign-nav-item{position:relative;display:flex!important;justify-content:space-between;align-items:center;padding:0 16px!important;color:#4b5563!important;font-size:13px!important;line-height:1.25;white-space:nowrap}
+.foreign-nav-parent-link{display:block;flex:1;padding:8px 0;color:inherit;text-decoration:none}
+.foreign-nav-item:hover,.foreign-nav-item:hover .foreign-nav-parent-link,.foreign-nav-submenu a:hover{background:#f5f8fd;color:#2469df!important}
+.foreign-nav-submenu{display:none;flex-direction:column;align-items:stretch;position:absolute;left:calc(100% - 1px);top:-10px;width:220px;padding:8px 0;background:#fff;border:1px solid #e9edf4;border-radius:0 14px 14px 14px;box-shadow:0 12px 35px rgba(15,35,65,.13)}
+.foreign-nav-item:hover .foreign-nav-submenu,.foreign-nav-item:focus-within .foreign-nav-submenu{display:flex}
+.foreign-nav-submenu a{display:block;width:100%;box-sizing:border-box;padding:7px 12px;color:#4b5563;font-size:13px;line-height:1.2;text-decoration:none;white-space:normal}
+
+@media (max-width: 1024px) {
+  .nav-links { display: none; }
+  .about-dropdown-menu, .foreign-nav-menu { left: 0; }
+  .foreign-nav-submenu { left: calc(100% - 1px); }
+}
+@media (max-width: 768px) {
+  .header-inner { padding: 10px 16px; }
+  .btn-outline span { display: none; }
+  .btn-outline { padding: 10px; }
+}
+/* В пункте «Оплата зарубежных сервисов» при наведении — только фиолетовый текст, без подложки */
+.foreign-nav-item.has-submenu:hover,
+.foreign-nav-item.has-submenu:focus-within {
+  background: transparent !important;
+  color: var(--primary-violet) !important;
+}
+.foreign-nav-item.has-submenu:hover .foreign-nav-parent-link,
+.foreign-nav-item.has-submenu:focus-within .foreign-nav-parent-link {
+  background: transparent !important;
+  color: var(--primary-violet) !important;
+}
+
+</style>
+
 <style id="openpay-unified-violet-hover">
 /* Единая фиолетовая подсветка пунктов меню во всех шапках OpenPay */
 header .nav-links > a:hover,
@@ -2708,25 +2944,20 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
   background-color: rgba(109, 40, 217, .075) !important;
 }
 </style>
-<style id="developer-seo-styles">
-.developer-seo-section{padding:42px 0 90px;background:#fff;position:relative;z-index:10}
-.developer-seo-content{max-width:1120px;color:#667085;font-size:16px;line-height:1.8}
-.developer-seo-content p{margin:0 0 18px}
-.developer-service-list{margin:0 0 22px 22px;padding:0;columns:2;column-gap:44px;color:#344054}
-.developer-service-list li{padding:3px 0;break-inside:avoid}
-@media(max-width:700px){.developer-seo-section{padding:28px 0 56px}.developer-seo-content{font-size:14px;line-height:1.7}.developer-service-list{columns:1}}
-</style><style id="developer-tools-match-neural-catalog">
-/* Каталог AI-инструментов — оформление как в neural-networks.html */
-#openpayServicesRows{width:100%}
-.developer-tools-grid{width:min(100% - 48px,1180px);margin:0 auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.developer-tools-grid .openpay-directory-card-tool{height:104px;display:flex;align-items:center;justify-content:center;padding:16px;border:1px solid #e3e7ef;border-radius:16px;background:#fff;transition:transform .2s,border-color .2s,box-shadow .2s}
-.developer-tools-grid .openpay-directory-card-tool:hover{transform:translateY(-2px);border-color:#c8b7f4;box-shadow:0 8px 22px rgba(50,45,100,.08)}
-.developer-tools-grid .openpay-directory-card-tool img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
-@media(max-width:900px){.developer-tools-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:600px){.developer-tools-grid{width:calc(100% - 28px);grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.developer-tools-grid .openpay-directory-card-tool{height:86px;padding:12px;border-radius:13px}}
+
+
+<style id="neural-stats-white-background">
+.neural-stats.service-user-stats,
+.neural-stats.service-user-stats .user-stats {
+  background: #fff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+}
 </style>
+
 </head>
-<body><header>
+<body>
+<header>
 <div class="header-inner">
 <a aria-label="OpenPay - главная страница" class="logo-container" href="index.html">
 <img alt="OpenPay Logo" class="logo-img" src="assets/mini_logo.png"/>
@@ -2771,342 +3002,53 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
 </div>
 </div>
 </header>
-<section class="service-hero">
-<div class="service-hero-inner">
-<h1>AI-инструменты для<br/><span>программистов</span></h1>
+
+<main>
+<section class="service-hero neural-hero"><div class="service-hero-inner neural-hero-inner">
+<h1>AI-инструменты для <span>программистов</span></h1>
 <p>Пополняйте карту рублями через СБП и оплачивайте AI-инструменты для разработки, подписки и API без лишних ограничений</p>
 <a class="service-hero-cta" href="/card-order">Выпустить виртуальную карту</a>
-<div class="service-subscriptions-card"><img alt="AI-инструменты и сервисы для разработчиков" src="assets/подписки.png"/></div>
-<div class="service-terminal-image"><img alt="Оплата картой через терминал" src="assets/прикладывание_карты_к_терминалу.png"/></div>
-</div>
-</section>
-<section class="service-user-stats"><div class="user-stats">
-<img alt="Пользователи" class="avatars-collage" src="assets/colage_avatars.png">
-<span class="user-count"><strong>1 000+</strong> активных пользователей сервиса</span>
-</img></div></section><section class="new-features-section">
-<div class="container">
-<div class="features-grid">
-<!-- Блок 01 -->
-<div class="feature-block block-01">
-<div class="block-number">01</div>
-<div class="feature-block-content">
-<h3>Мы гарант успешной оплаты</h3>
-<p>Отдел поддержки ваш помощник в оплате или возврате денег</p>
-</div>
-<div class="feature-icon-circle">
-<img alt="Гарантия" src="assets/confirm_logo.png">
-</img></div>
-</div>
-<!-- Блок 02 -->
-<div class="feature-block block-02">
-<div class="block-number">02</div>
-<div class="feature-block-content">
-<h3>Лёгкое открытие</h3>
-<p>Выпусти вирутальную карту всего за пару кликов</p>
-<img alt="Карта" class="rotated-card" src="assets/Карта подписок сервиса OpenPay.png"/>
-</div>
-<div class="block-02-icons">
-<div class="floating-icon icon-gpt"><img alt="ChatGPT" src="assets/Chat_gpt_logo.png"/></div>
-<div class="floating-icon icon-amazon"><img alt="Amazon" src="assets/amazon_logo.png"/></div>
-<div class="floating-icon icon-netflix"><img alt="Netflix" src="assets/netflix_logo.png"/></div>
-</div>
-</div>
-<!-- Блок 03 -->
-<div class="feature-block block-03">
-<div class="block-number">03</div>
-<div class="feature-block-content">
-<h3>Лёгкое пополнение по СБП</h3>
-<p>Карта пополняется рублями через СБП. Средства конвертируются в USD или EUR с наценкой 10%</p>
-</div>
-<div class="feature-icon-circle">
-<img alt="СБП" src="assets/sbp_logo.png"/>
-</div>
-</div>
-<!-- Блок 04 -->
-<div class="feature-block block-04">
-<div class="block-number">04</div>
-<div class="feature-block-content">
-<h3>Пополните удобно через любое приложение</h3>
-<p>Используйте приложение вашего банка для пополнения</p>
-</div>
-<div class="bank-logos-container">
-<div class="bank-logo-circle icon-sber"><img alt="Сбербанк" src="assets/sber_logo.png"/></div>
-<div class="bank-logo-circle icon-alfa"><img alt="Альфа-Банк" src="assets/alphabank_logo.jpg"/></div>
-<div class="bank-logo-circle icon-tinkoff"><img alt="Тинькофф" src="assets/tinkoff_logo.png"/></div>
-</div>
-</div>
+<div class="service-subscriptions-card"><img src="assets/подписки.png" alt="Популярные зарубежные подписки"></div>
+<div class="service-terminal-image"><img src="assets/прикладывание_карты_к_терминалу.png" alt="Оплата картой через терминал"></div>
+</div></section>
+<section class="neural-stats service-user-stats"><div class="user-stats"><img alt="Пользователи" class="avatars-collage" src="assets/colage_avatars.png"/><span class="user-count"><strong>200 000+</strong> активных клиентов сервиса</span></div></section>
+<section class="neural-catalog"><div class="catalog-header"><h2 class="catalog-title">Каталог <span>AI-инструментов</span> для программистов</h2><p class="catalog-subtitle">Выберите AI-инструмент, который хотите оплачивать</p></div><div class="neural-catalog-grid" id="neuralCatalogGrid"></div></section>
+<section class="neural-info"><div class="neural-info-inner">
+<h2>Оплачивайте AI-сервисы для разработки из России быстро и удобно</h2>
+<p>Программистам сегодня нужны не только IDE и облачные платформы, но и AI-инструменты для генерации кода, работы с API, автоматизации задач, анализа данных и ускорения разработки. Мы помогаем оплачивать зарубежные сервисы из России с помощью виртуальной карты, которую можно быстро выпустить и пополнить рублями через СБП. Такой формат подходит и для разовых платежей, и для регулярных подписок, которые нужны в ежедневной работе разработчика.</p>
+<button class="neural-more" id="neuralMoreButton" type="button" aria-expanded="false" aria-controls="neuralDetails">Подробнее <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+<div class="neural-details" id="neuralDetails" hidden>
+<p>Через нас удобно оплачивать AI-инструменты и сервисы, которые реально используют программисты и технические команды, например:</p>
+<ul>
+<li>Cursor AI</li>
+<li>ChatGPT и OpenAI API</li>
+<li>Claude Pro</li>
+<li>Gemini AI и Google AI Studio</li>
+<li>Windsurf</li>
+<li>Lovable.dev</li>
+<li>OpenRouter</li>
+<li>Supabase</li>
+<li>Cloudflare</li>
+<li>n8n</li>
+</ul>
+<p>Это удобно, когда нужно собрать рабочий стек для разработки, быстро подключить новый инструмент в проект или продлить доступ к уже используемому сервису без долгих поисков рабочего способа оплаты.</p>
+<p>Выпуск виртуальной карты занимает всего 2 минуты, поэтому вы можете не откладывать оплату важной подписки или API-доступа. Пополнение происходит рублями через СБП, а средства сразу можно использовать для зарубежных сервисов. Это особенно полезно, когда нужно срочно продлить Cursor AI, оплатить Claude Pro, пополнить баланс OpenAI API или подключить новый AI-инструмент для команды разработчиков.</p>
+<p>Для технических сервисов важна не только сама карта, но и её совместимость с международными платёжными системами. Поэтому мы поддерживаем 3D Secure — это критично для сервисов, которые используют Stripe и другие зарубежные шлюзы с дополнительной верификацией. На практике это особенно важно для AI-продуктов для разработчиков, где платёж может быть отклонён не из-за тарифа, а из-за несовместимости карты с требованиями сервиса.</p>
+<p>Наша карта подходит не только для обычных подписок, но и для рабочих сценариев с оплатой по факту использования. Если вы работаете с OpenAI API, подключаете AI-функции в продукт, настраиваете внутренние инструменты, ботов, плагины для IDE или автоматизацию процессов, карта помогает оплачивать такие расходы в понятном и предсказуемом формате. При этом для некоторых сервисов могут быть важны дополнительные условия — например, VPN, корректный регион аккаунта или настройка биллинга, и эти нюансы особенно важны для разработчиков, которые подключают сразу несколько зарубежных платформ в один стек.</p>
+<p>Сервисом уже пользуются более 200 000 активных клиентов, а карты работают более чем в 150 странах и подходят для оплаты 560+ зарубежных сервисов. Для программиста это означает простой рабочий сценарий: выпустить карту, пополнить её через СБП и продолжать пользоваться нужными AI-инструментами для кода, тестирования, прототипирования и автоматизации без лишних ограничений.</p>
 </div>
 </div>
 </section>
 <section class="sbp-blue-banner">
-<div class="container sbp-blue-banner-inner">
-<div class="sbp-banner-copy">
-<h2>Пополняйте карту по СБП картой любого<br class="desktop-break"/> банка России</h2>
-<p>Вы пополняете карту в ₽ по СБП (Система быстрых платежей)<br class="desktop-break"/> и моментально получаете $ на виртуальную карту</p>
-</div>
-<img alt="Пополнение карты OpenPay через СБП" class="sbp-banner-image" src="assets/короткая_чо_это_нахуй.png"/>
-</div>
+  <div class="container sbp-blue-banner-inner">
+    <div class="sbp-banner-copy">
+      <h2>Пополняйте карту по СБП картой любого<br class="desktop-break"> банка России</h2>
+      <p>Вы пополняете карту в ₽ по СБП (Система быстрых платежей)<br class="desktop-break"> и моментально получаете $ на виртуальную карту</p>
+    </div>
+    <img class="sbp-banner-image" src="assets/короткая_чо_это_нахуй.png" alt="Пополнение карты OpenPay через СБП">
+  </div>
 </section>
-<section class="apple-google-section">
-<div class="container">
-<h2>Привяжите виртуальную карту к Apple Pay, Google Pay <span class="one-minute-gradient">за 1 минуту</span></h2>
-<div class="apple-google-visual">
-<img alt="Добавление карты в Apple Pay и Google Pay" class="apple-google-base" src="assets/ap_gp_open_pay.png"/>
-<img alt="Доступные подписки" class="apple-google-overlay" src="assets/подписки.png"/>
-</div>
-</div>
-</section>
-<section class="use-cases-section">
-<div class="container">
-<h2 class="use-cases-title">Всё необходимое для современной разработки</h2>
-<p class="use-cases-subtitle">
-                Наслаждайтесь финансовой свободой без обменников, криптовалют, наличных и заморочек
-            </p>
-<div class="use-cases-grid">
-<!-- Блок 1: Нейросети -->
-<div class="use-case-card">
-<div class="use-case-header">
-<h3>AI-инструменты для кода</h3>
-<div class="use-case-icon">
-<svg fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
-<rect height="14" rx="2" width="20" x="2" y="5"></rect>
-<line x1="2" x2="22" y1="10" y2="10"></line>
-</svg>
-</div>
-</div>
-<div class="use-case-content">
-<div class="logo-stack">
-<img alt="ChatGPT" src="assets/Chat_gpt_logo.png">
-<img alt="DeepSeek" src="assets/deepseek_logo.png">
-<img alt="Claude" src="assets/claude_logo.png">
-</img></img></img></div>
-<p class="use-case-desc">Работайте с Cursor AI, Claude Pro, Gemini и другими помощниками для разработки</p>
-</div>
-</div>
-<!-- Блок 2: Подписки -->
-<div class="use-case-card">
-<div class="use-case-header">
-<h3>Оплачивайте API и модели</h3>
-<div class="use-case-icon">
-<svg fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24">
-<path d="M20 6L9 17l-5-5"></path>
-</svg>
-</div>
-</div>
-<div class="use-case-content">
-<div class="logo-stack">
-<img alt="Disney+" src="assets/disney_logo.jpg"/>
-<img alt="Netflix" src="assets/netflix_logo.png"/>
-<img alt="Discord" src="assets/discord_logo.png"/>
-</div>
-<p class="use-case-desc">Пополняйте OpenAI API, Google AI Studio и OpenRouter для интеграции AI в свои проекты</p>
-</div>
-</div>
-<!-- Блок 3: Игры -->
-<div class="use-case-card">
-<div class="use-case-header">
-<h3>Инфраструктура и автоматизация</h3>
-<div class="use-case-icon">
-<svg fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
-<line x1="6" x2="10" y1="12" y2="12"></line>
-<line x1="8" x2="8" y1="10" y2="14"></line>
-<line x1="15" x2="15.01" y1="13" y2="13"></line>
-<line x1="18" x2="18.01" y1="11" y2="11"></line>
-<rect height="12" rx="2" width="20" x="2" y="6"></rect>
-</svg>
-</div>
-</div>
-<div class="use-case-content">
-<div class="logo-stack">
-<img alt="Steam" src="assets/steam_logo.png"/>
-<img alt="Epic Games" src="assets/epic_games_logo.png"/>
-<img alt="Xbox" src="assets/xbox_logo.png"/>
-</div>
-<p class="use-case-desc">Используйте Supabase, Cloudflare, n8n и другие инструменты для запуска и развития проектов</p>
-</div>
-</div>
-</div>
-<div class="use-cases-cta">
-<button class="btn-primary-large">Выпустить зарубежную карту</button>
-</div>
-</div>
-</section><section class="catalog-section openpay-directory" id="openpay-services">
-<div class="container">
-<div class="catalog-header">
-<h2 class="catalog-title">Оплачивайте AI-сервисы для разработки из России быстро и удобно</h2>
-<p class="catalog-subtitle">Программистам сегодня нужны не только IDE и облачные платформы, но и AI-инструменты для генерации кода, работы с API, автоматизации задач, анализа данных и ускорения разработки. Мы помогаем оплачивать зарубежные сервисы из России с помощью виртуальной карты, которую можно быстро выпустить и пополнить рублями через СБП. Такой формат подходит и для разовых платежей, и для регулярных подписок, которые нужны в ежедневной работе разработчика.</p>
-</div>
-<div class="catalog-search-wrapper openpay-directory-search">
-<svg viewbox="0 0 24 24"><circle cx="11" cy="11" r="8"></circle><line x1="21" x2="16.65" y1="21" y2="16.65"></line></svg>
-<input autocomplete="off" class="catalog-search-input" id="openpayServicesSearch" placeholder="Найти инструмент: Cursor, OpenAI API, Supabase..." type="search"/>
-</div>
-<div class="openpay-directory-categories-wrap" id="openpayServicesCategoriesWrap">
-<nav aria-label="Категории оплачиваемых сервисов" class="openpay-directory-categories" id="openpayServicesCategories"></nav>
-</div>
-<div id="openpayServicesRows"></div>
-<div class="openpay-directory-empty" hidden="" id="openpayServicesEmpty">Сервисы не найдены</div>
-</div>
-</section><section aria-labelledby="openpay-advantages-title" class="openpay-advantages">
-<div class="oa-container">
-<h2 id="openpay-advantages-title">Преимущества <span>OpenPay</span></h2>
-<div class="oa-grid">
-<div class="oa-card oa-card-main oa-card-fill">
-<img alt="Гарантия OpenPay" class="oa-cover" loading="lazy" src="assets/Гарантия_Тимоша.jpg"/>
-</div>
-<div class="oa-card oa-card-fill">
-<img alt="Поддержка OpenPay" class="oa-cover" loading="lazy" src="assets/Тимоша_поддержка24на8.jpg"/>
-</div>
-<div class="oa-card oa-card-logos">
-<h3>Оплачивайте тысячи<br/>сервисов по всему миру</h3>
-<div aria-label="DeepSeek, Grok, Qwen, Kling AI, Lovable и Windsurf" class="oa-logo-stack">
-<div class="oa-logo-circle"><img alt="DeepSeek" loading="lazy" src="assets/deepseek_logo.png"/></div>
-<div class="oa-logo-circle"><img alt="Grok" loading="lazy" src="services/0082_Карта_для_Grok.webp"/></div>
-<div class="oa-logo-circle"><img alt="Qwen" loading="lazy" src="services/0083_Карта_для_Qwen.webp"/></div>
-<div class="oa-logo-circle"><img alt="Kling AI" loading="lazy" src="services/0192_Карта_для_Kling_AI.webp"/></div>
-<div class="oa-logo-circle"><img alt="Lovable" loading="lazy" src="services/0569_Карта_для_Lovable.webp"/></div>
-<div class="oa-logo-circle"><img alt="Windsurf" loading="lazy" src="services/0571_Карта_для_Windsurf.webp"/></div>
-</div>
-</div>
-<div class="oa-card oa-card-fill">
-<img alt="Прозрачный контроль транзакций" class="oa-cover" loading="lazy" src="assets/Контроль_транзакций_Openpay.jpg"/>
-</div>
-<div class="oa-card oa-card-currency oa-currency">
-<img alt="" aria-hidden="true" class="oa-currency-mini-logo" src="assets/mini_logo.png"/>
-<h3>Мультивалютный счёт</h3>
-<div aria-label="Доллары и евро" class="oa-currency-icons">
-<span class="oa-currency-icon"><img alt="Доллар" src="assets/dolar.png"/></span>
-<span class="oa-currency-icon euro"><img alt="Евро" src="assets/evro.png"/></span>
-</div>
-</div>
-<div class="oa-card oa-card-fill">
-<img alt="Мгновенное пополнение" class="oa-cover" loading="lazy" src="assets/Мгновенное пополнение.jpg"/>
-</div>
-</div>
-</div>
-</section><section class="pricing-section">
-<div class="container">
-<h2 class="pricing-title">Зарубежные карты</h2>
-<!-- Плашка с преимуществами -->
-<div class="features-banner">
-<div class="features-list">
-<div class="feature-item">
-<svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
-                        Дешевый выпуск
-                    </div>
-<div class="feature-item">
-<svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
-                        Низкая комиссия
-                    </div>
-<div class="feature-item">
-<svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
-                        Удобства с обращением
-                    </div>
-</div>
-<div class="guarantee-bar">
-<span>Гарантия:</span> поможем провести оплату или вернём деньги
-                </div>
-</div>
-<!-- Две колонки -->
-<div class="pricing-layout">
-<!-- Левая колонка (Карточка) -->
-<div class="pricing-left">
-<div class="pricing-card">
-<div class="card-image-wrapper">
-<img alt="Карта для подписок" src="assets/Карта подписок сервиса OpenPay.png"/>
-</div>
-<h3 class="card-title">Для подписок</h3>
-<div class="card-logos">
-<img alt="Apple ID" src="assets/apple_id_logo.png"/>
-<img alt="Steam" src="assets/steam_logo.png"/>
-<img alt="Netflix" src="assets/netflix_logo.png"/>
-<img alt="YouTube" src="assets/youtube_logo.png"/>
-<div class="logo-badge">+41</div>
-</div>
-<div class="info-box">
-<div class="info-row">
-<span>Валюта карты</span>
-<span>USD ($) / EUR (€)</span>
-</div>
-<div class="info-row">
-<span>Комиссия за транзакцию</span>
-<span>0%</span>
-</div>
-<div class="info-row">
-<span>Наценка при пополнении</span>
-<span>10%</span>
-</div>
-</div>
-<!-- БЛОК 1: Градиентная рамка -->
-<div class="card-features">
-<div class="card-feature-item">
-<svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
-                                Нейросети
-                            </div>
-<div class="card-feature-item">
-<svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
-                                Онлайн-сервисы
-                            </div>
-<div class="card-feature-item">
-<svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
-                                Для бизнеса и работы
-                            </div>
-<div class="card-feature-item">
-<svg fill="none" stroke-linecap="round" stroke-linejoin="round" viewbox="0 0 24 24"><path d="M20 6 9 17l-5-5"></path></svg>
-                                Гарантия оплаты
-                            </div>
-</div>
-<!-- БЛОК 2: Градиентная рамка -->
-<div class="price-block">
-<div class="price-wrapper">
-<span class="price">490 ₽ <del class="old-price">790 ₽</del></span>
-</div>
-<span class="badge-cheap">Дешево</span>
-</div>
-<button class="btn-card">Выпустить карту для подписок</button>
-<p class="issued-count">Сегодня выпущено 71 карта</p>
-</div>
-</div>
-<!-- Правая колонка (Персонаж) -->
-<div class="pricing-right">
-<div class="pricing-glow"></div>
-<img alt="OpenPay Character" class="pricing-character" src="assets/Асоциативный персонаж OpenPay.png"/>
-</div>
-</div>
-</div>
-</section><section class="materials-section">
-<div class="container">
-<h2 class="materials-title">Как оплачивать AI-инструменты для разработки</h2>
-<div class="materials-grid">
-<article class="material-card">
-<div aria-hidden="true" class="material-icons">
-<span class="material-icon">
-<svg fill="none" height="24" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="24">
-<rect height="17" rx="2" width="14" x="5" y="4"></rect>
-<path d="M9 4.5h6M9 12l2 2 4-4"></path>
-</svg>
-</span>
-</div>
-<h3>Инструкция по оплате</h3>
-<p>Разберём, как выпустить виртуальную карту и оплатить нужный сервис</p>
-<div class="material-actions">
-<a class="material-button material-button-outline" href="#">Подробнее <span aria-hidden="true">→</span></a>
-</div>
-</article>
-<article class="material-card">
-<div aria-label="Telegram и VK" class="material-icons">
-<span class="material-icon"><img alt="Telegram" src="assets/telegram_logo.png"/></span>
-<span class="material-icon"><img alt="VK" src="assets/vk_logo.png"/></span>
-</div>
-<h3>Наши соцсети</h3>
-<p>Подписывайтесь на наши каналы, чтобы быть<br class="desktop-break"/> в курсе новинок</p>
-<div class="material-actions">
-<a class="material-button material-button-outline" href="#">Наш телеграмм канал</a>
-<a class="material-button material-button-outline" href="#">Наш VK</a>
-</div>
-</article>
-</div>
-</div>
-</section><section class="developer-seo-section"><div class="container developer-seo-content"><p>Через нас удобно оплачивать AI-инструменты и сервисы, которые реально используют программисты и технические команды, например:</p><ul class="developer-service-list"><li>Cursor AI</li><li>ChatGPT и OpenAI API</li><li>Claude Pro</li><li>Gemini AI и Google AI Studio</li><li>Windsurf</li><li>Lovable.dev</li><li>OpenRouter</li><li>Supabase</li><li>Cloudflare</li><li>n8n</li></ul><p>Это удобно, когда нужно собрать рабочий стек для разработки, быстро подключить новый инструмент в проект или продлить доступ к уже используемому сервису без долгих поисков рабочего способа оплаты.</p><p>Выпуск виртуальной карты занимает всего 2 минуты, поэтому вы можете не откладывать оплату важной подписки или API-доступа. Пополнение происходит рублями через СБП, а средства сразу можно использовать для зарубежных сервисов. Это особенно полезно, когда нужно срочно продлить Cursor AI, оплатить Claude Pro, пополнить баланс OpenAI API или подключить новый AI-инструмент для команды разработчиков.</p><p>Для технических сервисов важна не только сама карта, но и её совместимость с международными платёжными системами. Поэтому мы поддерживаем 3D Secure — это критично для сервисов, которые используют Stripe и другие зарубежные шлюзы с дополнительной верификацией. На практике это особенно важно для AI-продуктов для разработчиков, где платёж может быть отклонён не из-за тарифа, а из-за несовместимости карты с требованиями сервиса.</p><p>Наша карта подходит не только для обычных подписок, но и для рабочих сценариев с оплатой по факту использования. Если вы работаете с OpenAI API, подключаете AI-функции в продукт, настраиваете внутренние инструменты, ботов, плагины для IDE или автоматизацию процессов, карта помогает оплачивать такие расходы в понятном и предсказуемом формате. При этом для некоторых сервисов могут быть важны дополнительные условия — например, VPN, корректный регион аккаунта или настройка биллинга, и эти нюансы особенно важны для разработчиков, которые подключают сразу несколько зарубежных платформ в один стек.</p><p>Сервисом уже пользуются более 200 000 активных клиентов, а карты работают более чем в 150 странах и подходят для оплаты 560+ зарубежных сервисов. Для программиста это означает простой рабочий сценарий: выпустить карту, пополнить её через СБП и продолжать пользоваться нужными AI-инструментами для кода, тестирования, прототипирования и автоматизации без лишних ограничений.</p></div></section><main class="faq-page openpay-faq service-faq"><h1 class="faq-title">Частые вопросы об оплате AI-инструментов</h1><div class="faq-layout"><div class="faq-content"><section class="faq-group" id="service-faq"><details class="faq-item openpay-faq-item"><summary>Какие AI-инструменты для программистов можно оплатить через Плати по всему миру?</summary><div class="faq-answer openpay-faq-answer"><p>В каталоге представлены Cursor AI, ChatGPT и OpenAI API, Claude Pro, Gemini AI и Google AI Studio, Windsurf, Lovable.dev, OpenRouter, Supabase, Cloudflare и n8n. Доступность конкретного платежа зависит от правил сервиса и платёжного провайдера.</p></div></details><details class="faq-item openpay-faq-item"><summary>Можно ли оплачивать не только подписку, но и API для разработки?</summary><div class="faq-answer openpay-faq-answer"><p>Да, карта может использоваться для оплаты сервисов с биллингом по факту использования, в том числе API. Перед пополнением проверьте, что выбранный сервис принимает карту и что в аккаунте корректно настроен биллинг.</p></div></details><details class="faq-item openpay-faq-item"><summary>Нужен ли VPN для оплаты AI-инструментов?</summary><div class="faq-answer openpay-faq-answer"><p>Необходимость VPN зависит от правил конкретной платформы, региона аккаунта и доступности сервиса. VPN сам по себе не гарантирует успешную оплату; используйте корректные данные аккаунта и соблюдайте условия выбранной платформы.</p></div></details><details class="faq-item openpay-faq-item"><summary>Почему для оплаты AI-сервисов важна поддержка 3D Secure?</summary><div class="faq-answer openpay-faq-answer"><p>3D Secure — дополнительный этап подтверждения платежа. Некоторые зарубежные платёжные шлюзы, включая используемые отдельными сервисами решения на базе Stripe, могут требовать такую проверку. Поддержка 3D Secure повышает совместимость, но не гарантирует одобрение каждой операции.</p></div></details><details class="faq-item openpay-faq-item"><summary>Сколько времени занимает старт и как быстро можно оплатить нужный сервис?</summary><div class="faq-answer openpay-faq-answer"><p>Выпуск виртуальной карты занимает около 2 минут. После выпуска пополните её рублями через СБП и дождитесь зачисления средств. Фактическое время проведения платежа зависит от банка, платёжной системы и правил самого сервиса.</p></div></details></section></div></div></main><footer aria-label="Информация об OpenPay" class="openpay-footer" id="contacts">
+<main class="faq-page openpay-faq service-faq"><h1 class="faq-title">Частые вопросы об оплате AI-инструментов</h1><div class="faq-layout"><div class="faq-content"><section class="faq-group" id="service-faq"><details class="faq-item openpay-faq-item"><summary>Какие AI-инструменты для программистов можно оплатить через Плати по всему миру?</summary><div class="faq-answer openpay-faq-answer"><p>В каталоге представлены Cursor AI, ChatGPT и OpenAI API, Claude Pro, Gemini AI и Google AI Studio, Windsurf, Lovable.dev, OpenRouter, Supabase, Cloudflare и n8n. Доступность конкретного платежа зависит от правил сервиса и платёжного провайдера.</p></div></details><details class="faq-item openpay-faq-item"><summary>Можно ли оплачивать не только подписку, но и API для разработки?</summary><div class="faq-answer openpay-faq-answer"><p>Да, карта может использоваться для оплаты сервисов с биллингом по факту использования, в том числе API. Перед пополнением проверьте, что выбранный сервис принимает карту и что в аккаунте корректно настроен биллинг.</p></div></details><details class="faq-item openpay-faq-item"><summary>Нужен ли VPN для оплаты AI-инструментов?</summary><div class="faq-answer openpay-faq-answer"><p>Необходимость VPN зависит от правил конкретной платформы, региона аккаунта и доступности сервиса. VPN сам по себе не гарантирует успешную оплату; используйте корректные данные аккаунта и соблюдайте условия выбранной платформы.</p></div></details><details class="faq-item openpay-faq-item"><summary>Почему для оплаты AI-сервисов важна поддержка 3D Secure?</summary><div class="faq-answer openpay-faq-answer"><p>3D Secure — дополнительный этап подтверждения платежа. Некоторые зарубежные платёжные шлюзы, включая используемые отдельными сервисами решения на базе Stripe, могут требовать такую проверку. Поддержка 3D Secure повышает совместимость, но не гарантирует одобрение каждой операции.</p></div></details><details class="faq-item openpay-faq-item"><summary>Сколько времени занимает старт и как быстро можно оплатить нужный сервис?</summary><div class="faq-answer openpay-faq-answer"><p>Выпуск виртуальной карты занимает около 2 минут. После выпуска пополните её рублями через СБП и дождитесь зачисления средств. Фактическое время проведения платежа зависит от банка, платёжной системы и правил самого сервиса.</p></div></details></section></div></div></main><footer aria-label="Информация об OpenPay" class="openpay-footer" id="contacts">
 <div class="openpay-footer-main">
 <div class="openpay-footer-company-column">
 <a aria-label="OpenPay - главная страница" href="index.html"><img alt="OpenPay" class="openpay-footer-logo" src="assets/openpay_logo_name.png"/></a>
@@ -3143,235 +3085,9 @@ header .nav-links .foreign-nav-submenu a:focus-visible {
 </nav>
 <p class="openpay-footer-copyright">© 2026 «OpenPay»</p>
 </div>
-</footer><script>
-        document.addEventListener('mousemove', (e) => {
-            const widget = document.querySelector('.services-widget');
-            if(widget) {
-                const xAxis = (window.innerWidth / 2 - e.pageX) / 50;
-                const yAxis = (window.innerHeight / 2 - e.pageY) / 50;
-                widget.style.transform = `translate(${-xAxis * 1.5}px, ${-yAxis * 1.5}px)`;
-            }
-        });
-    </script>
-<script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const track = document.getElementById('reviewsTrack');
-            const prevBtn = document.getElementById('prevBtn');
-            const nextBtn = document.getElementById('nextBtn');
-            const cards = document.querySelectorAll('.review-card');
-            
-            let currentIndex = 0;
-            
-            function getSlideWidth() {
-                if (cards.length === 0) return 0;
-                const cardWidth = cards[0].getBoundingClientRect().width;
-                return cardWidth + 24; 
-            }
-
-            function getVisibleCards() {
-                const width = window.innerWidth;
-                if (width <= 768) return 1;
-                if (width <= 1200) return 2;
-                return 3;
-            }
-
-            function updateCarousel() {
-                const slideWidth = getSlideWidth();
-                const visibleCards = getVisibleCards();
-                const maxIndex = cards.length - visibleCards;
-                
-                if (currentIndex < 0) currentIndex = 0;
-                if (currentIndex > maxIndex) currentIndex = maxIndex;
-                
-                track.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
-                
-                if (currentIndex === 0) {
-                    prevBtn.classList.remove('active');
-                    prevBtn.classList.add('inactive');
-                    prevBtn.style.pointerEvents = 'none';
-                } else {
-                    prevBtn.classList.remove('inactive');
-                    prevBtn.classList.add('active');
-                    prevBtn.style.pointerEvents = 'auto';
-                }
-                
-                if (currentIndex >= maxIndex) {
-                    nextBtn.classList.remove('active');
-                    nextBtn.classList.add('inactive');
-                    nextBtn.style.pointerEvents = 'none';
-                } else {
-                    nextBtn.classList.remove('inactive');
-                    nextBtn.classList.add('active');
-                    nextBtn.style.pointerEvents = 'auto';
-                }
-            }
-
-            prevBtn.addEventListener('click', () => {
-                if (currentIndex > 0) {
-                    currentIndex--;
-                    updateCarousel();
-                }
-            });
-
-            nextBtn.addEventListener('click', () => {
-                const visibleCards = getVisibleCards();
-                const maxIndex = cards.length - visibleCards;
-                if (currentIndex < maxIndex) {
-                    currentIndex++;
-                    updateCarousel();
-                }
-            });
-
-            window.addEventListener('resize', () => {
-                currentIndex = 0;
-                updateCarousel();
-            });
-
-            updateCarousel();
-        });
-    </script>
-<script>
-const openpayDirectoryData = [{"name": "Cursor AI", "cat": "dev", "img": "services/0071_Карта_для_Cursor_AI.svg"}, {"name": "ChatGPT и OpenAI API", "cat": "dev", "img": "services/0090_Карта_для_OpenAI_API.webp"}, {"name": "Claude Pro", "cat": "dev", "img": "services/0065_Карта_для_Claude_Pro.svg"}, {"name": "Gemini AI и Google AI Studio", "cat": "dev", "img": "services/0144_Карта_для_Google_Gemini_API.svg"}, {"name": "Windsurf", "cat": "dev", "img": "services/0571_Карта_для_Windsurf.webp"}, {"name": "Lovable.dev", "cat": "dev", "img": "services/0569_Карта_для_Lovable.webp"}, {"name": "OpenRouter", "cat": "dev", "img": "services/0096_Карта_для_OpenRouter.webp"}, {"name": "Supabase", "cat": "dev", "img": "services/0573_Карта_для_Supabase.webp"}, {"name": "Cloudflare", "cat": "dev", "img": "services/0567_Карта_для_Cloudflare.svg"}, {"name": "n8n", "cat": "dev", "img": "services/0576_Карта_для_n8n_Cloud.webp"}];
-const openpayDirectoryCategories = [{"id":"dev","name":"AI-инструменты для разработки"}];
-(function () {
-    const root = document.getElementById('openpay-services');
-    if (!root) return;
-    const nav = document.getElementById('openpayServicesCategories');
-    const rows = document.getElementById('openpayServicesRows');
-    const search = document.getElementById('openpayServicesSearch');
-    const empty = document.getElementById('openpayServicesEmpty');
-    let selected = 'dev';
-
-    function draw() {
-        nav.innerHTML = '';
-        openpayDirectoryCategories.forEach(cat => {
-            const chip = document.createElement('button');
-            chip.type = 'button';
-            chip.className = 'openpay-directory-chip' + (selected === cat.id ? ' active' : '');
-            chip.textContent = cat.name;
-            chip.addEventListener('click', () => {
-                selected = selected === cat.id ? '' : cat.id;
-                draw();
-            });
-            nav.appendChild(chip);
-        });
-
-        rows.innerHTML = '';
-        const query = search.value.trim().toLocaleLowerCase('ru');
-        const items = openpayDirectoryData.filter(item => {
-            const categoryMatch = !selected || item.cat === selected;
-            const searchMatch = !query || item.name.toLocaleLowerCase('ru').includes(query);
-            return categoryMatch && searchMatch;
-        });
-
-        if (!items.length) {
-            empty.hidden = false;
-            return;
-        }
-        empty.hidden = true;
-
-        const grid = document.createElement('div');
-        grid.className = 'developer-tools-grid';
-        grid.setAttribute('aria-label', 'Каталог AI-инструментов для разработчиков');
-
-        items.forEach(item => {
-            const card = document.createElement('div');
-            card.className = 'openpay-directory-card-tool';
-
-            const img = document.createElement('img');
-            img.src = item.img;
-            img.alt = item.name;
-            img.loading = 'lazy';
-            img.decoding = 'async';
-            img.onerror = () => { img.onerror = null; img.style.visibility = 'hidden'; };
-
-            card.appendChild(img);
-            grid.appendChild(card);
-        });
-
-        rows.appendChild(grid);
-    }
-
-    search.addEventListener('input', draw);
-    draw();
-})();
-</script>
-<script>
-  // FAQ: анимация может безопасно менять направление даже при быстрых повторных кликах.
-  document.querySelectorAll('.openpay-faq-item').forEach((item) => {
-    const summary = item.querySelector('summary');
-    const answer = item.querySelector('.openpay-faq-answer');
-    const duration = 520;
-    const easing = 'cubic-bezier(0.22, 1, 0.36, 1)';
-    let currentAnimation = null;
-    let isExpanded = item.open;
-
-    summary.addEventListener('click', (event) => {
-      event.preventDefault();
-      isExpanded = !isExpanded;
-      const shouldOpen = isExpanded;
-      const targetPadding = window.matchMedia('(max-width: 640px)').matches ? 17 : 20;
-
-      // Считываем именно текущее визуальное положение до отмены WAAPI-анимации.
-      const computed = getComputedStyle(answer);
-      const currentHeight = parseFloat(computed.height) || 0;
-      const currentPadding = parseFloat(computed.paddingBottom) || 0;
-      if (currentAnimation) {
-        currentAnimation.cancel();
-        currentAnimation = null;
-      }
-
-      answer.style.overflow = 'hidden';
-      answer.style.height = `${currentHeight}px`;
-      answer.style.paddingBottom = `${currentPadding}px`;
-
-      if (shouldOpen) {
-        item.open = true;
-        item.classList.add('faq-expanded');
-        // Измеряем полный контент при нулевом нижнем padding.
-        answer.style.paddingBottom = '0px';
-        answer.style.height = 'auto';
-        const fullHeight = answer.scrollHeight;
-        answer.style.height = `${currentHeight}px`;
-        answer.style.paddingBottom = `${currentPadding}px`;
-
-        currentAnimation = answer.animate(
-          [
-            { height: `${currentHeight}px`, paddingBottom: `${currentPadding}px` },
-            { height: `${fullHeight}px`, paddingBottom: `${targetPadding}px` }
-          ],
-          { duration: Math.max(1, duration * Math.min(1, Math.abs(fullHeight - currentHeight) / Math.max(fullHeight, 1))), easing, fill: 'forwards' }
-        );
-        const animation = currentAnimation;
-        animation.onfinish = () => {
-          if (currentAnimation !== animation || !isExpanded) return;
-          answer.style.height = 'auto';
-          answer.style.paddingBottom = '';
-          answer.style.overflow = '';
-          currentAnimation = null;
-        };
-      } else {
-        item.classList.remove('faq-expanded');
-        currentAnimation = answer.animate(
-          [
-            { height: `${currentHeight}px`, paddingBottom: `${currentPadding}px` },
-            { height: '0px', paddingBottom: '0px' }
-          ],
-          { duration: Math.max(1, duration * Math.min(1, (currentHeight + currentPadding) / Math.max(answer.scrollHeight + targetPadding, 1))), easing, fill: 'forwards' }
-        );
-        const animation = currentAnimation;
-        animation.onfinish = () => {
-          if (currentAnimation !== animation || isExpanded) return;
-          item.open = false;
-          answer.style.height = '';
-          answer.style.paddingBottom = '';
-          answer.style.overflow = '';
-          currentAnimation = null;
-        };
-      }
-    });
-  });
-</script>
-<script defer="" src="/static/js/auth.js"></script>
+</footer>
+<script>const neuralDirectoryData = [{"name":"Cursor AI","cat":"dev","img":"services/0071_Карта_для_Cursor_AI.svg"},{"name":"ChatGPT и OpenAI API","cat":"dev","img":"services/0090_Карта_для_OpenAI_API.webp"},{"name":"Claude Pro","cat":"dev","img":"services/0065_Карта_для_Claude_Pro.svg"},{"name":"Gemini AI и Google AI Studio","cat":"dev","img":"services/0144_Карта_для_Google_Gemini_API.svg"},{"name":"Windsurf","cat":"dev","img":"services/0571_Карта_для_Windsurf.webp"},{"name":"Lovable.dev","cat":"dev","img":"services/0569_Карта_для_Lovable.webp"},{"name":"OpenRouter","cat":"dev","img":"services/0096_Карта_для_OpenRouter.webp"},{"name":"Supabase","cat":"dev","img":"services/0573_Карта_для_Supabase.webp"},{"name":"Cloudflare","cat":"dev","img":"services/0567_Карта_для_Cloudflare.svg"},{"name":"n8n","cat":"dev","img":"services/0576_Карта_для_n8n_Cloud.webp"}];
+(function(){const grid=document.getElementById("neuralCatalogGrid");if(!grid)return;neuralDirectoryData.forEach(item=>{const card=document.createElement("div");card.className="neural-service-card";card.title=item.name;const img=document.createElement("img");img.src=item.img;img.alt=item.name;img.loading="lazy";img.decoding="async";img.onerror=()=>{img.onerror=null;img.style.visibility="hidden";};card.appendChild(img);grid.appendChild(card);});const button=document.getElementById("neuralMoreButton");const details=document.getElementById("neuralDetails");button.addEventListener("click",()=>{const open=button.getAttribute("aria-expanded")==="true";button.setAttribute("aria-expanded",String(!open));details.hidden=open;button.firstChild.textContent=open?"Подробнее ":"Свернуть ";});})();</script>
+<script defer src="/static/js/auth.js"></script>
 </body>
 </html>
